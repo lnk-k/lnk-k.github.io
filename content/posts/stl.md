@@ -1,7 +1,7 @@
 +++
 title = 'Stl'
 date = '2026-12-07T23:46:24+08:00'
-draft = true
+draft = false
 description = '整理 Python 列表的 11 个方法，讲解下标、切片、浅拷贝，以及如何用列表实现栈和最小堆。'
 tags = ['Python', 'list', '栈', '最小堆']
 categories = ['学习笔记']
